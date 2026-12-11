@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GameMeta – Gizlilik Politikası / Privacy Policy</title>
+<style>
+:root{--bg:#fff;--fg:#1c1c1e;--mut:#5f6368;--bd:#e3e3e8;--ac:#1a56db;--card:#f6f7f9}
+@media (prefers-color-scheme:dark){:root{--bg:#121316;--fg:#ececf0;--mut:#a0a4ab;--bd:#2c2e34;--ac:#7aa7ff;--card:#1b1d22}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+main{max-width:820px;margin:0 auto;padding:24px 18px 64px}h1{font-size:1.6rem;margin:.2em 0}
+h2{font-size:1.1rem;margin:1.7em 0 .4em;padding-top:.6em;border-top:1px solid var(--bd)}a{color:var(--ac)}.mut{color:var(--mut);font-size:.92rem}
+.lang{display:flex;gap:8px;margin-bottom:10px}.lang button{border:1px solid var(--bd);background:var(--card);color:var(--fg);padding:6px 14px;border-radius:8px;cursor:pointer;font:inherit}
+.lang button.on{border-color:var(--ac);color:var(--ac);font-weight:600}ul{padding-left:1.2em}li{margin:.3em 0}
+.w{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.95rem}th,td{border:1px solid var(--bd);padding:6px 10px;text-align:left;vertical-align:top}th{background:var(--card)}
+.pg{display:none}body.tr #tr,body.en #en{display:block}
+</style></head>
+<body class="tr"><main>
+<div class="lang"><button id="btr" class="on" type="button">Türkçe</button><button id="ben" type="button">English</button></div>
+
+<div class="pg" id="tr">
+<h1>GameMeta – Gizlilik Politikası</h1>
+<p class="mut">@aykutsen1987 · Son güncelleme: 11 Aralık 2026 · Sürüm 1.0.0</p>
+
+<h2>1. Veri sorumlusu</h2>
+<p>Bu politika, <b>@aykutsen1987</b> tarafından yayımlanan <b>GameMeta</b> Android uygulaması (<code>com.gamemeta.controller</code>) ve Windows için <b>GameMeta PC</b> eşlik uygulaması için geçerlidir. İletişim: <a href="mailto:aykutsen1987@gmail.com">aykutsen1987@gmail.com</a></p>
+<p>GameMeta, telefonunuzu Windows bilgisayarınız için kablosuz oyun kumandasına çevirir. Kumanda verileri <b>yalnızca sizin yerel ağınız (Wi-Fi) veya Bluetooth üzerinden kendi bilgisayarınıza</b> gönderilir; bizim bir sunucumuz yoktur.</p>
+
+<h2>2. İşlenen veriler</h2>
+<div class="w"><table>
+<tr><th>Veri</th><th>Amaç</th><th>Saklama</th></tr>
+<tr><td><b>Kumanda girdileri:</b> tuş, çubuk, tetik, klavye/fare eşlemesi, hareket (jiroskop/ivmeölçer) değerleri</td><td>Oyun kumandası olarak çalışmak; yalnızca sizin bilgisayarınıza şifreli (AES-256-GCM) gönderilir</td><td>Saklanmaz; anlık işlenir</td></tr>
+<tr><td><b>Eşleştirme kodu</b></td><td>Telefon ile bilgisayarınız arasındaki bağlantıyı doğrulamak ve şifrelemek</td><td>Telefonda Android Keystore ile şifreli; bilgisayarda kullanıcı klasörünüzde (<code>%AppData%\GameMeta</code>). Yeni kod üretince eski cihazlar geçersiz olur</td></tr>
+<tr><td><b>Bağlantı bilgileri:</b> bilgisayarınızın IP adresi ve adı, seçtiğiniz Bluetooth cihazının adresi</td><td>Otomatik yeniden bağlanma</td><td>Yalnızca telefonunuzda</td></tr>
+<tr><td><b>Telefonun model adı</b> (ör. SM-M515F)</td><td>Bilgisayardaki “bilinen cihazlar” listesinde göstermek</td><td>Yalnızca sizin bilgisayarınızda, son 20 cihaz</td></tr>
+<tr><td><b>Ağda bilgisayar bulma:</b> yerel ağda yayın (broadcast) isteği ve bilgisayarın adıyla yanıtı</td><td>“PC bul” özelliği</td><td>Saklanmaz; yalnızca yerel ağda kalır, internete çıkmaz</td></tr>
+<tr><td><b>Açık program adı:</b> bilgisayarda o an öndeki programın adı (ör. oyun.exe)</td><td>Oyuna özel kumanda profiline otomatik geçiş</td><td>Bilgisayardan telefona anlık gönderilir; yalnızca siz “bu oyun için kullan” derseniz telefonda saklanır</td></tr>
+<tr><td><b>Günlük (log) kayıtları:</b> bağlantı olayları, hata mesajları, cihaz modeli, program adı</td><td>Sorun giderme</td><td>Telefonda ve bilgisayarda yerel dosya (bilgisayar: 14 gün sonra otomatik silinir). Telefondaki satırlar sizin bilgisayarınızdaki günlüğe de yazılır. Yalnızca siz “Sorun bildir”/“Tanılama raporu”nu başkasıyla paylaşırsanız dışarı çıkar</td></tr>
+<tr><td><b>Kamera görüntüsü</b></td><td>Yalnızca eşleştirme QR kodunu okumak</td><td>Kaydedilmez, gönderilmez</td></tr>
+<tr><td><b>Reklam ve cihaz verileri:</b> reklam kimliği (GAID), IP adresi, cihaz modeli/işletim sistemi, dil, yaklaşık konum (IP’den), uygulama sürümü, reklam gösterim/tıklama bilgileri, hata/performans verileri</td><td>Reklam gösterimi, ölçümü ve dolandırıcılığın önlenmesi; reklam ortakları tarafından işlenir</td><td>Reklam ortaklarının politikalarına tabidir</td></tr>
+<tr><td><b>Cihazınızda kalan veriler:</b> kumanda yerleşimleri/profiller, ayarlar, oyun-profil eşlemeleri, görünüm ve dil tercihleri, reklam tercihiniz</td><td>Uygulamanın çalışması</td><td>Yalnızca cihazınızda; uygulamayı kaldırınca veya uygulama verilerini silince silinir</td></tr>
+</table></div>
+<p><b>Toplamadığımız veriler:</b> kesin konum, rehber, mikrofon, fotoğraf/dosya, ödeme bilgisi, kimlik numarası, ad-soyad, e-posta/telefon. Uygulamayı kullanmak için kullanıcı hesabı oluşturmanız istenmez. Uygulama içi satın alma yoktur. Kumanda verileriniz için bizim tarafımızda hiçbir sunucu yoktur.</p>
+
+<h2>3. İzinler</h2>
+<ul>
+<li><b>Kamera:</b> yalnızca QR kod ile eşleştirme için.</li>
+<li><b>Bluetooth (yakındaki cihazlara bağlanma):</b> Bluetooth ile bilgisayara bağlanmak için; yalnızca siz Bluetooth modunu seçerseniz.</li>
+<li><b>İnternet ve ağ durumu:</b> yerel ağdaki bilgisayarla iletişim ve reklam hizmetleri için.</li>
+<li><b>Titreşim:</b> oyundaki titreşimi telefonda hissettirmek için.</li>
+<li><b>Reklam kimliği:</b> reklam hizmetleri için (aşağıya bakın).</li>
+</ul>
+<p>Uygulama konum, mikrofon, rehber veya depolama izni istemez. Hareket sensörleri izin gerektirmez ve yalnızca kumanda girdisi üretmek için cihazda işlenir.</p>
+
+<h2>4. Reklamlar ve tercihiniz</h2>
+<p>Uygulama reklam gösterir: ana kumanda ekranının üst kısmında ince bir banner (kumanda tuşlarının üzerinde değil; ayarlar ve yerleşim düzenleyici açıkken gösterilmez) ve geçiş reklamları (oyuna girişte, oyundan çıkışta ve ayarlar kapatılınca, en fazla 45 saniyede bir). İlk açılışta <b>Reklamlar ve gizlilik</b> penceresinde tercihiniz sorulur; reklam hizmeti tercihinizi verdikten sonra başlatılır. Kabul ederseniz reklamlar ilgi alanlarınıza göre kişiselleştirilebilir; reddederseniz <b>kişiselleştirilmemiş (genel)</b> reklamlar gösterilir; reklam sayısı değişmez. Tercihinizi istediğiniz zaman <b>Ayarlar → Hakkında → Kişiselleştirilmiş reklamlar</b> bölümünden değiştirebilirsiniz (değişiklik uygulama yeniden başlatılınca geçerli olur). Ayrıca cihazınızda <b>Ayarlar → Google → Reklamlar</b> bölümünden kişiselleştirmeyi sınırlayabilir veya reklam kimliğinizi sıfırlayabilirsiniz.</p>
+<ul><li>Unity LevelPlay (ve LevelPlay üzerinden bağlanan reklam ağları): <a href="https://unity.com/legal/privacy-policy" rel="noopener">unity.com/legal/privacy-policy</a></li></ul>
+
+<h2>5. Yerel ağ ve Bluetooth bağlantısı</h2>
+<p>Telefon ve bilgisayar birbirine <b>yerel ağınız (UDP) veya Bluetooth</b> üzerinden bağlanır. Her paket, eşleştirme kodundan türetilen anahtarla AES-256-GCM ile şifrelenir ve doğrulanır; kodu bilmeyen bir cihaz kumandanızı kullanamaz. “PC bul” özelliği yerel ağda bilgisayarın adını açıkça (şifresiz) duyurur; bu bilgi internete çıkmaz. Kimliği doğrulanmamış cihazlar bilgisayar tarafından yok sayılır. Bilgisayarda klavye/fare eşlemesi kullanıldığında, telefondan gelen tuş vuruşları Windows’a iletilir; bunu yalnızca eşleştirdiğiniz ve kodunu bildiğiniz cihazlar yapabilir. Güvenlik duvarı kurallarını (UDP 26760/26761, yalnızca özel ve etki alanı ağları) kurulum programı sizin onayınızla ekler.</p>
+
+<h2>6. Üçüncü taraf hizmetler</h2>
+<div class="w"><table>
+<tr><th>Hizmet</th><th>Amaç</th><th>Gizlilik politikası</th></tr>
+<tr><td>Unity LevelPlay ve bağlı reklam ağları</td><td>Reklam gösterimi ve ölçümü</td><td><a href="https://unity.com/legal/privacy-policy" rel="noopener">unity.com/legal/privacy-policy</a></td></tr>
+<tr><td>Google Play Services</td><td>Reklam kimliği ve Play altyapısı</td><td><a href="https://policies.google.com/privacy" rel="noopener">policies.google.com/privacy</a></td></tr>
+<tr><td>GitHub (ViGEmBus sürücüsünün indirilmesi — yalnızca Windows kurulumunda)</td><td>Sanal Xbox kumanda sürücüsünü resmi kaynağından indirmek; kurulum programı indirilen dosyanın imzasını doğrular. Kullanıcı verisi gönderilmez</td><td><a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub Privacy Statement</a></td></tr>
+</table></div>
+<p>GameMeta PC uygulaması <b>telemetri, analiz veya otomatik hata gönderimi yapmaz</b>; internete yalnızca kurulum sırasında sürücü indirmek için bağlanır.</p>
+
+<h2>7. Yurt dışına aktarım</h2>
+<p>Reklam ortakları verileri Türkiye dışındaki ülkelerde (ör. ABD, AB) işleyebilir. Bu aktarım, reklam özelliğinin çalışması için gereklidir ve uygulama içi onayınıza dayanır; reklam kişiselleştirmesini yukarıda belirtildiği gibi kapatabilirsiniz. Kumanda verileriniz yurt dışına aktarılmaz; yalnızca kendi bilgisayarınıza gider.</p>
+
+<h2>8. Saklama ve silme</h2>
+<p>Bizim sunucumuzda hesabınıza veya kumanda kullanımınıza ait hiçbir kayıt tutulmaz. Telefondaki veriler uygulamayı kaldırdığınızda (veya <b>Ayarlar → Uygulamalar → GameMeta → Depolama → Verileri sil</b> ile) silinir. Bilgisayardaki veriler için GameMeta’yı <code>GameMeta-Uninstall.bat</code> ile kaldırıp <code>%AppData%\GameMeta</code> klasörünü silebilirsiniz; günlük dosyaları 14 gün sonra kendiliğinden silinir. Reklam ortaklarında tutulan verileriniz için <a href="mailto:aykutsen1987@gmail.com">aykutsen1987@gmail.com</a> adresine yazabilirsiniz.</p>
+
+<h2>9. Çocuklar</h2>
+<p>Uygulama 13 yaşın altındaki çocuklara yönelik değildir ve bu yaş grubundan bilerek kişisel veri toplamaz. Böyle bir durumu fark ederseniz bize yazın, ilgili veriyi sileriz.</p>
+
+<h2>10. Güvenlik</h2>
+<p>Kumanda bağlantıları AES-256-GCM ile şifrelenir; eşleştirme kodu telefonda donanım destekli Android Keystore ile saklanır; yedekleme kapalıdır. Makul teknik ve idari önlemler alınır; ancak hiçbir iletişim yönteminin tamamen risksiz olmadığı unutulmamalıdır. Bir veri ihlali olursa mevzuattaki süreler içinde Kişisel Verileri Koruma Kurulu’na ve gerekirse etkilenen kişilere bildirim yapılır.</p>
+
+<h2>11. Haklarınız (KVKK m.11)</h2>
+<p>Verilerinizin işlenip işlenmediğini öğrenme, bilgi talep etme, düzeltme, silme/yok etme, işlemeye itiraz etme, rızanızı geri çekme ve zarara uğramanız halinde tazminat talep etme haklarına sahipsiniz. AB/Birleşik Krallık (GDPR) ve Kaliforniya (CCPA) kullanıcıları da erişim, düzeltme, silme ve itiraz haklarına sahiptir. Taleplerinizi <a href="mailto:aykutsen1987@gmail.com">aykutsen1987@gmail.com</a> adresine iletebilirsiniz. Şikayet hakkınız saklıdır: Kişisel Verileri Koruma Kurumu.</p>
+
+<h2>12. Değişiklikler</h2>
+<p>Bu politika güncellenebilir; güncel sürüm bu sayfada yayımlanır. Son güncelleme: <b>11 Aralık 2026</b>.</p>
+</div>
+
+<div class="pg" id="en">
+<h1>GameMeta – Privacy Policy</h1>
+<p class="mut">@aykutsen1987 · Last updated: 11 December 2026 · Version 1.0.0</p>
+
+<h2>1. Controller</h2>
+<p>This policy applies to the <b>GameMeta</b> Android app (<code>com.gamemeta.controller</code>) and the <b>GameMeta PC</b> companion app for Windows, published by <b>@aykutsen1987</b>. Contact: <a href="mailto:aykutsen1987@gmail.com">aykutsen1987@gmail.com</a></p>
+<p>GameMeta turns your phone into a wireless game controller for your Windows PC. Controller data is sent <b>only over your own local network (Wi-Fi) or Bluetooth to your own computer</b>; we do not operate a server.</p>
+
+<h2>2. Data we process</h2>
+<div class="w"><table>
+<tr><th>Data</th><th>Purpose</th><th>Retention</th></tr>
+<tr><td><b>Controller input:</b> buttons, sticks, triggers, keyboard/mouse mapping, motion (gyroscope/accelerometer) values</td><td>Working as a game controller; sent encrypted (AES-256-GCM) to your own PC only</td><td>Not stored; processed instantly</td></tr>
+<tr><td><b>Pairing code</b></td><td>Authenticating and encrypting the connection between your phone and your PC</td><td>On the phone encrypted with the Android Keystore; on the PC in your user folder (<code>%AppData%\GameMeta</code>). Generating a new code revokes old devices</td></tr>
+<tr><td><b>Connection info:</b> your PC’s IP address and name, the address of the Bluetooth device you chose</td><td>Automatic reconnection</td><td>On your phone only</td></tr>
+<tr><td><b>Phone model name</b> (e.g. SM-M515F)</td><td>Shown in the “known devices” list on your PC</td><td>On your PC only, last 20 devices</td></tr>
+<tr><td><b>PC discovery:</b> a broadcast request on the local network and the PC’s name in the reply</td><td>“Find PCs” feature</td><td>Not stored; stays on the local network, never sent to the internet</td></tr>
+<tr><td><b>Foreground program name:</b> the name of the program currently in front on the PC (e.g. game.exe)</td><td>Automatic switch to a per-game controller profile</td><td>Sent from PC to phone instantly; stored on the phone only if you choose “use for this game”</td></tr>
+<tr><td><b>Log records:</b> connection events, error messages, device model, program name</td><td>Troubleshooting</td><td>Local file on the phone and PC (PC: deleted automatically after 14 days). Lines from the phone are also written to the log on your PC. Leaves your devices only if you share “Report a problem”/“Diagnostics” with someone</td></tr>
+<tr><td><b>Camera image</b></td><td>Only to read the pairing QR code</td><td>Not saved, not sent</td></tr>
+<tr><td><b>Ad and device data:</b> advertising ID (GAID), IP address, device model/OS, language, approximate location (from IP), app version, ad impression/click data, crash/performance data</td><td>Serving and measuring ads and preventing fraud; processed by ad partners</td><td>Per ad partners’ policies</td></tr>
+<tr><td><b>Data kept on your device:</b> controller layouts/profiles, settings, game-to-profile assignments, look and language choices, your ad choice</td><td>Running the app</td><td>Only on your device; deleted on uninstall or when you clear app data</td></tr>
+</table></div>
+<p><b>We do not collect:</b> precise location, contacts, microphone, photos/files, payment info, government IDs, real name, email/phone. You are not asked to create a user account. There are no in-app purchases. We keep no server-side records of your controller use.</p>
+
+<h2>3. Permissions</h2>
+<ul>
+<li><b>Camera:</b> only for QR-code pairing.</li>
+<li><b>Bluetooth (connect to nearby devices):</b> to connect to the PC over Bluetooth; only if you choose Bluetooth mode.</li>
+<li><b>Internet and network state:</b> to talk to the PC on the local network and for ad services.</li>
+<li><b>Vibration:</b> to let you feel game rumble on the phone.</li>
+<li><b>Advertising ID:</b> for ad services (see below).</li>
+</ul>
+<p>The app does not request location, microphone, contacts or storage permissions. Motion sensors need no permission and are processed on the device only to produce controller input.</p>
+
+<h2>4. Advertising and your choice</h2>
+<p>The app shows ads: a thin banner at the top of the main controller screen (not over the controller buttons; hidden while Settings and the layout editor are open) and interstitial ads (when you enter the game, when you leave it, and when Settings is closed — at most once every 45 seconds). On first launch the <b>Ads &amp; privacy</b> dialog asks for your choice; the ad service starts only after you choose. If you accept, ads may be personalized to your interests; if you decline, <b>non-personalized (generic)</b> ads are shown, and the number of ads does not change. You can change your choice anytime in <b>Settings → About → Personalised ads</b> (it takes effect after the app restarts). You can also limit personalization or reset your advertising ID in your device’s <b>Settings → Google → Ads</b>.</p>
+<ul><li>Unity LevelPlay (and the ad networks connected through LevelPlay): <a href="https://unity.com/legal/privacy-policy" rel="noopener">unity.com/legal/privacy-policy</a></li></ul>
+
+<h2>5. Local network and Bluetooth connection</h2>
+<p>Phone and PC connect to each other over <b>your local network (UDP) or Bluetooth</b>. Every packet is encrypted and authenticated with AES-256-GCM using a key derived from the pairing code; a device that does not know the code cannot use your controller. The “Find PCs” feature announces the PC’s name in clear text on the local network; this never leaves the local network. Unauthenticated devices are ignored by the PC. When keyboard/mouse mapping is used, key presses from the phone are passed to Windows; only devices you paired and whose code is known can do this. The installer adds firewall rules (UDP 26760/26761, private and domain networks only) with your approval.</p>
+
+<h2>6. Third-party services</h2>
+<div class="w"><table>
+<tr><th>Service</th><th>Purpose</th><th>Privacy policy</th></tr>
+<tr><td>Unity LevelPlay and connected ad networks</td><td>Serving and measuring ads</td><td><a href="https://unity.com/legal/privacy-policy" rel="noopener">unity.com/legal/privacy-policy</a></td></tr>
+<tr><td>Google Play Services</td><td>Advertising ID and Play infrastructure</td><td><a href="https://policies.google.com/privacy" rel="noopener">policies.google.com/privacy</a></td></tr>
+<tr><td>GitHub (downloading the ViGEmBus driver — Windows setup only)</td><td>Downloading the virtual Xbox controller driver from its official source; the installer verifies the file’s signature. No user data is sent</td><td><a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub Privacy Statement</a></td></tr>
+</table></div>
+<p>The GameMeta PC app performs <b>no telemetry, analytics or automatic error reporting</b>; it connects to the internet only to download the driver during setup.</p>
+
+<h2>7. International transfers</h2>
+<p>Ad partners may process data in countries outside Türkiye (e.g. USA, EU). This transfer is needed for the ad feature and is based on your in-app consent; you can turn off ad personalization as described above. Your controller data is not transferred abroad; it goes only to your own computer.</p>
+
+<h2>8. Retention and deletion</h2>
+<p>We keep no records about your account or controller use on any server of ours. Data on the phone is deleted when you uninstall the app (or via <b>Settings → Apps → GameMeta → Storage → Clear data</b>). For data on the PC, uninstall GameMeta with <code>GameMeta-Uninstall.bat</code> and delete the <code>%AppData%\GameMeta</code> folder; log files are deleted automatically after 14 days. For data held by ad partners, email <a href="mailto:aykutsen1987@gmail.com">aykutsen1987@gmail.com</a>.</p>
+
+<h2>9. Children</h2>
+<p>The app is not directed to children under 13 and does not knowingly collect personal data from them. If you notice such a case, email us and we will delete the data.</p>
+
+<h2>10. Security</h2>
+<p>Controller connections are encrypted with AES-256-GCM; the pairing code is stored on the phone with the hardware-backed Android Keystore; app backup is disabled. Reasonable technical and organizational measures are applied; however, no communication method is completely risk-free. In case of a data breach, the competent authority and, where required, affected users are notified within legal deadlines.</p>
+
+<h2>11. Your rights</h2>
+<p>You may request access, correction and deletion, object to processing, and withdraw consent where applicable (Turkish KVKK, EEA/UK GDPR, California CCPA). Send requests to <a href="mailto:aykutsen1987@gmail.com">aykutsen1987@gmail.com</a>. You may also complain to your data protection authority.</p>
+
+<h2>12. Changes</h2>
+<p>This policy may be updated; the current version is published on this page. Last updated: <b>11 December 2026</b>.</p>
+</div>
+</main>
+<script>
+(function(){var b=document.body,t=document.getElementById('btr'),e=document.getElementById('ben');
+function s(l){b.className=l;document.documentElement.lang=l;t.className=l==='tr'?'on':'';e.className=l==='en'?'on':'';}
+t.onclick=function(){s('tr')};e.onclick=function(){s('en')};
+var nl=(navigator.language||'tr').toLowerCase();s(nl.indexOf('tr')===0?'tr':(nl.indexOf('en')===0?'en':'tr'));})();
+</script></body></html>
